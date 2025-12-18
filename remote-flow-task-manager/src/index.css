@@ -1,0 +1,18 @@
+:root{
+    --primary:#2563EB;
+    --bg:#F8FAFC;
+    --text: #1F2937;
+    --success: #22C55E;
+    --warning: #FACC15;
+    --danger: #EF4444;
+}
+
+body{
+    background-color: var(--bg);
+    border: 0;
+    margin: 0;
+}
+.header{
+    background-color: var(--primary);
+    height: 50px;
+}
